@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+   <style>
+    .increment-style{
+      background-color: rgb(230, 145, 145);
+      border-radius: 10px;
+      border: none;
+    }
+    .decrement-style{
+      background-color: rgb(230, 127, 127);
+      border-radius: 10px;
+      border: none;
+    }
+    .reset-style{
+      background-color:rgb(230, 123, 123);
+      color:#fff;
+      border-radius: 10px;
+      border: none;
+      padding: 10px;
+    }
+    .value-style{
+      font-size: 50px;
+    } 
+   </style>
+  </head>
+  <body>
+    <div style="display: flex; flex-direction: column;
+    justify-content: center; height: 100vh; align-items: center;">
+      <h1 id="counter-value-id">0</h1>
+    <div>
+      <button onclick="increment()" class="increment-style">Increment</button>
+      <button onclick="decrement()" class="decrement-style">Decrement</button>
+      <button onclick="reset()" class="reset-style">Reset</button>
+      <script src="counter.js"></script>
+      </div>
+
+    </div>
+  </body>
+</html>

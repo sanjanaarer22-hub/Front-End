@@ -1,0 +1,84 @@
+
+.img-style{
+    height: 220px;
+    width: 220px;
+    background-color: rgb(248, 125, 87);
+    border-radius: 60px;
+
+}
+.main-card{
+  
+    background: linear-gradient(rgb(223, 59, 141),rgb(252, 189, 250));
+     padding: 15px;
+     height: 220px;
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     border: 2px solid black;
+     margin-left: 20px;
+     margin-right: 20px;
+     padding-left: 20px;
+     box-shadow: 5px 5px 5px black;
+       
+
+}
+.login-style{
+
+background-color: transparent;
+color: aliceblue;
+padding: 10px 20px;
+border-radius: 10px;
+font-weight: bold;
+font-size:60px;
+
+
+   
+}
+.nav-info >ul{
+    display: flex;
+    gap: 200px;
+    color: aliceblue;
+    font-size: 80px;
+    list-style: none;
+    font-weight: bold;
+      font-size: 50px
+    
+
+}
+.ice-style{
+    height: 30vh;
+    width: 40vh;
+    border-top-right-radius:20px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-bottom: 0px;
+    font-size: 200px;
+    
+   
+
+}
+.icecreamlogo{
+    background-color: black;
+    color: aliceblue;
+    align-items: center;
+    padding: 140px;
+    height: 180px;
+    width: 200px;
+
+}
+.footer-card{
+    background-color: black;
+    color: aliceblue;
+    display: flex;
+    flex-direction: row;
+    height: 30vh;
+    width: 200vh;
+    font-size: 50px;
+    gap: 400px;
+    margin-top: 40px;
+
+}
+.ice-card{
+    font-size: 40px;
+}

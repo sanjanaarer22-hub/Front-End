@@ -1,0 +1,54 @@
+.main-card{
+    background-color: rgb(209, 58, 108);
+    display: flex;
+    justify-content: space-around;
+    height: 150px;
+    gap: 30px;
+    
+}
+.moon{
+    height: 150px;
+}
+.sub{
+    background-color: rgb(224, 221, 221);
+    display: flex;
+   
+}
+.sun{
+   background-color: rgb(218, 230, 230);
+   height: 100px;
+   width: 100px;
+   display: flex; 
+   justify-content: space-between;
+   gap: 150px;
+}
+.image-style{
+    height: 200px;
+    width: 200px;
+    border-radius: 15px;
+    background-color: rgb(208, 222, 222);
+    display: block;
+}
+.run{
+     height: 200px;
+    width: 200px;
+    border-radius: 15px;
+    background-color: rgb(208, 222, 222);
+    display: block;
+      justify-content: space-between;
+
+
+}
+.img-style{
+    height: 200px;
+    width: 200px;
+    border-radius: 15px;
+    background-color: rgb(208, 222, 222);
+    display: block;
+      justify-content: space-between;
+
+}
+.button-style{
+    
+
+}

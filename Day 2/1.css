@@ -1,0 +1,58 @@
+.mainheading {
+  color: rgb(25, 16, 16);
+  font-size: 50px;
+  text-align: center;
+}
+.PARAGRAPH_STYLE {
+  color: red;
+  background-color: rgb(190, 181, 181);
+}
+.box-2{
+    height: 20vh;
+    width: 20vw;
+    border: 2px solid rgb(144, 45, 45);
+    margin-left: 500px;
+    border-radius:10px;
+    text-align: center;
+    padding: 10px;
+    
+    cursor: pointer;
+}
+.box-2:hover{
+    box-shadow: rgb(144, 45, 45) 0px 5px 15px;
+    
+}
+.img-style{
+    height: 10vh;
+    width: 11vw;
+    
+    
+}.Add-to-cart-style{
+    
+    margin-top: 10px;
+    background-color: rgb(210, 94, 40);
+    border: none;
+    padding: 10px;
+    border-radius:10px;
+    cursor:pointer;
+}
+.Buy-now-style{
+    margin-top: 10px;
+    background-color: rgb(213, 72, 40);
+    border: none;
+    color: #fff;
+    padding: 10px;
+    border-radius:10px;
+    cursor:pointer;
+}
+.Buy-now-style:hover{
+    background-color: seagreen;
+
+}
+.Add-to-cart-style:hover{
+    background-color: rgb(61, 18, 219);
+}
+.main-card{
+    display: flex;
+    justify-content: space-around;
+}

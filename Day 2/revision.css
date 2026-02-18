@@ -1,0 +1,75 @@
+.mainheading {
+  color: rgb(144, 45, 45);
+  font-size: 50px;
+  text-align: center;
+  background-color: rgb(21, 20, 20);
+}
+.paragraph_style {
+  color: red;
+  background-color: rgb(190, 181, 181);
+}   
+.box-1{
+    height: 30vh;
+    width: 20vw;
+    border: 2px solid rgb(144, 45, 45);
+    border-radius:10px;
+    text-align:center;
+    padding: 10px;
+    cursor: pointer;
+    justify-content: space-between;
+
+
+}
+.box-1:hover{
+    box-shadow: rgb(144, 45, 45) 0px 5px 15px;
+    
+}
+
+.img-style{
+    height: 19vh;
+    width: 11vw;
+    
+    
+}
+.Add-to-cart-style{
+     margin-top: 10px;
+    background-color: rgb(210, 94, 40);
+    border: none;
+    padding: 20px;
+    border-radius:10px;
+    cursor:pointer;
+    color: #fff;
+    font-size: 50px;
+}
+.Buy-now-style{
+    margin-top: 10px;
+    background-color: rgb(213, 72, 40);
+    border: none;
+    color: #fff;
+    padding: 20px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size: 50px;
+   
+}
+.Buy-now-style:hover{
+    background-color: seagreen;
+
+}
+.Add-to-cart-style:hover{
+    background-color: rgb(61, 18, 219);
+}
+.main-card{
+    display: flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items: center;
+    height: 100vh;
+    justify-content: space-between;
+}
+.buttons-card{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+  
+}

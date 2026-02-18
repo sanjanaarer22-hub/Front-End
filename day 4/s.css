@@ -1,0 +1,23 @@
+.main-box {
+  background-color: rgb(119, 169, 171);
+  border: solid;
+  border-radius: 15px;
+}
+.text-box {
+  margin-left: 20px;
+}
+.image-box {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(113, 113, 152);
+  border-radius: 15px;
+  border: solid;
+}
+.image-box1 {
+  display: block;
+  background-color: rgb(179, 112, 112);
+  border-radius: 15px;
+  border: solid;
+}
+.box-2 {
+}

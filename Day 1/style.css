@@ -1,0 +1,34 @@
+.main-heading {
+  color: blue;
+  background-color: rgb(161, 189, 184);
+}
+.main-heading {
+  color: green;
+  text-align: center;
+  background-color: rgb(190, 181, 181);
+}
+.paragraph_style {
+  color: red;
+  background-color: rgb(190, 181, 181);
+}
+.button_style {
+  color: #fff;
+  background-color: rgb(192, 125, 125);
+}
+.button_style {
+  color: #fff;
+  background-color: rgb(30, 27, 27);
+  border: none;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-left: 50px;
+  padding-right: 50px;
+  margin-left: 50px;
+  margin-top: 50px;
+  border-radius: 20px;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  /* border-style: solid;
+    border-width: 15px;*/
+    border-color: rgb(25, 16, 16); */
+}
